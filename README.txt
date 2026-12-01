@@ -1,0 +1,1 @@
+Install: brave://extensions (or chrome://extensions) > Developer mode > Load unpacked > pick this folder. Refresh Plex, play something, move the mouse: a Float button appears top-right of the page. Also: toolbar icon or Alt+Shift+P.

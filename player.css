@@ -1,0 +1,29 @@
+﻿/* Launch button: sits in Plex's bottom-right control row (inherits Plex's own button styling),
+   with a floating fallback if the row can't be found. Plus error toasts. */
+#plex-float-button.plex-float-inline {
+  display: inline-flex; align-items: center; justify-content: center; line-height: 0;
+}
+#plex-float-button.plex-float-inline svg { display: block; width: 20px; height: 20px; pointer-events: none; }
+#plex-float-button.plex-float-fixed {
+  position: fixed; top: 14px; right: 120px; z-index: 2147483646;
+  width: 32px; height: 32px; padding: 0; margin: 0;
+  display: inline-flex; align-items: center; justify-content: center; line-height: 0;
+  color: rgba(255,255,255,.65); background: transparent; border: 0; border-radius: 6px;
+  cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .2s ease;
+}
+#plex-float-button.plex-float-fixed.plex-float-visible { opacity: 1; pointer-events: auto; }
+#plex-float-button.plex-float-fixed:hover { background: #ffffff20; }
+#plex-float-button.plex-float-fixed svg { display: block; width: 20px; height: 20px; pointer-events: none; }
+#plex-float-button[aria-pressed="true"] { color: #e5a00d; }
+#plex-float-button:disabled { opacity: .5; cursor: wait; }
+#plex-float-toast {
+  position: fixed; z-index: 2147483647; bottom: 80px; left: 50%;
+  transform: translateX(-50%); max-width: min(480px, 80vw); width: max-content;
+  box-sizing: border-box; padding: 14px 18px; background: #202127; color: white;
+  border: 1px solid #ffffff25; border-radius: 8px; box-shadow: 0 8px 32px #0006;
+  font: 14px/1.5 system-ui, sans-serif;
+}
+
+
+
+
