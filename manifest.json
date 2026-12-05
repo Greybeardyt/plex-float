@@ -1,10 +1,10 @@
-﻿{
+{
   "manifest_version": 3,
   "name": "Plex Float",
-  "version": "1.0.0",
-  "description": "A video-only Plex pop-out using native Picture-in-Picture.",
+  "version": "1.1.0",
+  "description": "A video-only Plex pop-out using native Picture-in-Picture, plus playback speed control.",
   "minimum_chrome_version": "105",
-  "permissions": ["activeTab", "scripting"],
+  "permissions": ["activeTab", "scripting", "storage"],
   "background": { "service_worker": "background.js" },
   "action": {
     "default_title": "Plex Float: pop out / return to tab",
