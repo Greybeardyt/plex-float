@@ -27,3 +27,31 @@
 
 
 
+/* Playback speed button: sits immediately left of the Float button, same look. */
+#plex-float-speed.plex-float-inline {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 32px;
+  font: 600 11px/1 system-ui, sans-serif;
+}
+#plex-float-speed.plex-float-fixed {
+  position: fixed; top: 14px; right: 156px; z-index: 2147483646;
+  min-width: 36px; height: 32px; padding: 0 6px; margin: 0; box-sizing: border-box;
+  display: inline-flex; align-items: center; justify-content: center;
+  font: 600 11px/1 system-ui, sans-serif;
+  color: rgba(255,255,255,.65); background: transparent; border: 0; border-radius: 6px;
+  cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .2s ease;
+}
+#plex-float-speed.plex-float-fixed.plex-float-visible { opacity: 1; pointer-events: auto; }
+#plex-float-speed.plex-float-fixed:hover { background: #ffffff20; }
+#plex-float-speed.plex-float-speed-on { color: #e5a00d; }
+#plex-float-speed-menu {
+  position: fixed; z-index: 2147483647; min-width: 72px; padding: 4px; box-sizing: border-box;
+  display: flex; flex-direction: column; gap: 1px;
+  background: #202127; color: white; border: 1px solid #ffffff25; border-radius: 8px; box-shadow: 0 8px 32px #0006;
+}
+#plex-float-speed-menu button {
+  appearance: none; margin: 0; padding: 6px 10px; border: 0; border-radius: 5px;
+  background: transparent; color: inherit; cursor: pointer; text-align: left;
+  font: 600 12px/1.2 system-ui, sans-serif;
+}
+#plex-float-speed-menu button:hover { background: #ffffff18; }
+#plex-float-speed-menu button.plex-float-speed-current { color: #e5a00d; background: #ffffff12; }
